@@ -49,7 +49,7 @@ Prefer **allocated** (size on disk) for rankings; call out sparse VM disks (e.g.
 2. Firmlink / Data-volume descend skip when canonical twin already in tree (path rules + optional `/usr/share/firmlinks`).
 3. `CanonicalPath` display helpers (`~/…`, prefer `/Users` over Data twin).
 4. Exclusive Overview categories + bar denominator = sum(categories) or scanned root, never imply Other > used.
-5. New Biggest Files page UI + inspector (ref: `DiskMap-BiggestFiles.png`).
+5. New Biggest Files page UI + inspector (the design mockup is no longer in the repo).
 6. Overview quiet health + worth-looking-at + honest reclaim copy.
 7. Regression tests.
 

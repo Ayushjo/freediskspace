@@ -91,7 +91,7 @@ Keep canvas implementations; redesign chrome only.
 - Shell IA + destinations  
 - Per-page catalogs already shipped (Forgotten, Reviewable, Developer, Applications, Old Downloads, Media, FolderInsight, …)  
 - Design tokens as a starting point (extend spacing scale / inspector primitives)  
-- Reference PNGs under `docs/reference/` + page audits under `docs/audits/`  
+- Page audits under `docs/audits/`  
 - Ad-hoc build + Swift Testing suite  
 
 ---

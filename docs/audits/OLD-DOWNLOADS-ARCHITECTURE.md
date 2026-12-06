@@ -1,6 +1,6 @@
 # Old Downloads redesign architecture
 
-Reference: `docs/reference/DiskMap-OldDownloads.png`
+Reference: the original design mockup (removed from the repo; the shipped app is the reference now)
 
 ## Role
 

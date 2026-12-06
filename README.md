@@ -105,6 +105,9 @@ For a complete scan, grant Full Disk Access in **System Settings › Privacy & S
 
 Checksums are listed on each [release](https://github.com/Ayushjo/freediskspace/releases).
 
+> [!IMPORTANT]
+> freedisk.space is only published here on GitHub Releases and on [freedisk.space](https://www.freedisk.space). It's always free. If another site asks you to pay for it or offers a different download, don't run that file.
+
 ## How cleanup stays safe
 
 1. **Choosing isn't deleting.** Anything you pick goes to a basket first. Nothing moves until you review the list and confirm.
@@ -165,13 +168,15 @@ The project started as DiskMap. The source targets, the bundle identifier `com.a
 
 ## Contributing
 
-Issues and pull requests are welcome. Before you start, read [AGENTS.md](AGENTS.md). It's short, and it covers the rules every change keeps:
+Bug reports, ideas and pull requests are welcome. The project has one maintainer and handles people's files, so a few rules keep it safe:
 
-- All removal goes through the cleanup queue and the Trash, apart from the exceptions AGENTS.md documents.
-- Nothing calls the network, apart from the optional update check.
-- Changes to the protected-locations list are called out in the pull request.
+- **[CONTRIBUTING.md](CONTRIBUTING.md)** explains the flow: bugs go in issues, new features are agreed in an issue or discussion before any code.
+- **[AGENTS.md](AGENTS.md)** holds the rules every change keeps, whether a person or an AI tool writes it. All removal goes through the cleanup queue and the Trash, nothing calls the network apart from the optional update check, and changes to the protected-locations list are called out.
+- **[AI_POLICY.md](AI_POLICY.md)** covers AI-assisted contributions: say what you used, and understand every line you send.
 
-Run `scripts/test.sh` before sending a change, and add a test for anything new.
+## Security
+
+If you find a way the app could delete or move files you didn't choose, or send anything off your computer, please report it privately. See **[SECURITY.md](SECURITY.md)**.
 
 ## Learn more
 

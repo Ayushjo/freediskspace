@@ -15,21 +15,38 @@ on:
         type: boolean
         default: false
 
+# Least privilege: jobs only read the repository.
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   visual:
-    runs-on: macos-14
+    runs-on: macos-15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
 
       - name: Select Xcode
         run: sudo xcode-select -s "$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)/Contents/Developer"
 
       - name: Render and compare
-        run: scripts/render-all.sh ${{ inputs.update && '--update' || '' }}
+        env:
+          UPDATE_BASELINES: ${{ inputs.update && 'true' || 'false' }}
+        run: |
+          if [ "$UPDATE_BASELINES" = "true" ]; then
+            scripts/render-all.sh --update
+          else
+            scripts/render-all.sh
+          fi
 
       - name: Upload renders and diffs
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: visual
           path: |

@@ -1,0 +1,44 @@
+name: Feature request
+description: Suggest something new or a change to how something works
+labels: ["enhancement", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas are welcome. Please search [existing issues](https://github.com/Ayushjo/freediskspace/issues?q=is%3Aissue) first.
+
+        Some requests won't fit the project's promises: nothing is deleted outside the Trash-first cleanup, nothing calls the network, and there's no one-click "scan and clean". See [docs/PRD.md](https://github.com/Ayushjo/freediskspace/blob/main/docs/PRD.md) for what the app aims to be.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      multiple: true
+      options:
+        - Mac
+        - Windows
+        - Command line (diskmap)
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe what you're trying to do and what gets in the way today.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Anything you've tried instead?
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Contributing
+      options:
+        - label: I'd like to work on this myself (please wait for a maintainer to agree on the approach before opening a pull request)

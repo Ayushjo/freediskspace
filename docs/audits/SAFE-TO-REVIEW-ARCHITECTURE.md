@@ -1,7 +1,7 @@
 # Safe to Review / Caches — architecture (2026-09-14)
 
 Branch: `feat/redesign-safe-to-review`
-UI ref: `docs/reference/DiskMap-SafeToReview.png` (Caches drill)
+UI ref: the original design mockup (removed from the repo; the shipped app is the reference now)
 
 ## Problem
 `CleanReviewView` stacks giant cards per QuickWins hit with Reveal/Add on every row — passive and path-centric.

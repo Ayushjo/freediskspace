@@ -1,7 +1,7 @@
 # Forgotten Files — architecture (2026-09-14)
 
 Branch: `feat/redesign-forgotten-files` (from `feat/redesign-biggest-folders`).
-UI reference: `docs/reference/DiskMap-ForgottenFiles.png`.
+UI reference: the original design mockup (removed from the repo; the shipped app is the reference now)
 
 ## Bug in current UI
 

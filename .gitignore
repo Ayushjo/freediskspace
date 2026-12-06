@@ -32,3 +32,20 @@ design/**/*.mp4
 # The website lives in its own repo (Ayushjo/freedisk-website).
 # Local editor / preview config
 .claude/launch.json
+
+# Local scratch: screenshots, logs and one-off scripts belong outside the repo
+/*.png
+/*.ps1
+*.log
+Thumbs.db
+desktop.ini
+
+# Secrets and signing material must never be committed
+*.p12
+*.pfx
+*.pem
+*.key
+*.mobileprovision
+*.cer
+.env
+.env.*

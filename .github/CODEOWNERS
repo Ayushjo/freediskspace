@@ -1,0 +1,21 @@
+# Changes to these paths need the maintainer's review. They hold the
+# promises the project makes to users: nothing is deleted outside the
+# cleanup queue, nothing calls the network, and releases are what they say.
+# See AGENTS.md for the rules behind each one.
+
+# Default owner
+*                                               @Ayushjo
+
+# Deletion paths and the protected-locations list (AGENTS.md rules 1 and 3)
+/Sources/DiskMapCore/CleanupQueue.swift          @Ayushjo
+/Sources/DiskMapCore/TimeMachineSnapshotRemoval.swift @Ayushjo
+/windows/src/DiskMap.Core/CleanupQueue.cs        @Ayushjo
+
+# The only networking (AGENTS.md rule 2)
+/Sources/DiskMapApp/Updates.swift                @Ayushjo
+
+# CI, release and repository policy
+/.github/                                        @Ayushjo
+/scripts/                                        @Ayushjo
+/AGENTS.md                                       @Ayushjo
+/SECURITY.md                                     @Ayushjo
