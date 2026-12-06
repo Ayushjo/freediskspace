@@ -1,6 +1,6 @@
 # File Browser redesign architecture
 
-Reference: `docs/reference/DiskMapFileBrowser.png`
+Reference: the original design mockup (removed from the repo; the shipped app is the reference now)
 
 ## Role
 

@@ -4,7 +4,7 @@
 
 **Behavior source of truth:** [OSS_Disk_Analyzer_Product_Specification.md](reference/OSS_Disk_Analyzer_Product_Specification.md)
 
-**Visual direction:** [DiskMap1.png](reference/DiskMap1.png) (Explore), [DiskMap2.png](reference/DiskMap2.png) (Overview). DiskBuddy images in `docs/reference/` are competitive references only.
+**Visual direction:** the Explore and Overview design mockups this was built from are no longer in the repo; the shipped app is the reference.
 
 **Philosophy:** DiskBuddy shows storage. DiskMap helps the user understand it.
 
