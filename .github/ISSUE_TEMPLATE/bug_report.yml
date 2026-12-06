@@ -1,0 +1,87 @@
+name: Bug report
+description: Something in the app doesn't work as it should
+labels: ["bug", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this.
+
+        **If the bug could delete or move files you didn't choose, or sends data off your computer, don't file it here.** Report it privately instead: [Report a vulnerability](https://github.com/Ayushjo/freediskspace/security/advisories/new).
+
+        Please search [existing issues](https://github.com/Ayushjo/freediskspace/issues?q=is%3Aissue) first.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Mac
+        - Windows
+        - Command line (diskmap)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: From the About window, or the release you downloaded.
+      placeholder: "0.5.0"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system and version
+      placeholder: "macOS 15.2 on Apple silicon / Windows 11 24H2"
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Scan ~/code
+        2. Open Developer
+        3. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: files-affected
+    attributes:
+      label: Did anything move to the Trash or Recycle Bin that you didn't expect?
+      options:
+        - "No"
+        - "Yes (I'll report it privately instead)"
+    validations:
+      required: true
+  - type: dropdown
+    id: full-disk-access
+    attributes:
+      label: Full Disk Access (Mac only)
+      options:
+        - Granted
+        - Not granted
+        - Not sure
+        - Not on a Mac
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or logs
+      description: Anything else that helps. Check screenshots for file names you'd rather keep private.
+  - type: dropdown
+    id: ai
+    attributes:
+      label: Did you use an AI tool to write this report?
+      description: That's fine, but you must have reproduced the problem yourself. See AI_POLICY.md.
+      options:
+        - "No"
+        - "Yes, and I reproduced the problem myself"
+    validations:
+      required: true

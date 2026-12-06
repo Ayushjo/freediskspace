@@ -135,3 +135,24 @@ exception is described in rule 1), no networking, `windows/src/DiskMap.Core/Clea
 holds the Windows excluded-paths list — changes to it get called out.
 Files marked `UNVERIFIED` follow the same verify-then-unflag rule.
 Build/test: `dotnet build windows\DiskMap.Win.slnx`, `dotnet test windows\DiskMap.Win.slnx`.
+
+## Issues, pull requests and commits
+
+These apply to every agent working in this repo, and to the human driving it.
+The full policy is [AI_POLICY.md](AI_POLICY.md).
+
+- NEVER open an issue, pull request or discussion, or reply to a reviewer, on
+  your own. A human decides when something is posted and writes or approves
+  the words.
+- NEVER put conversation details, prompts, local paths, usernames or other
+  private context into commit messages, pull request descriptions or code
+  comments.
+- Pull requests follow `.github/PULL_REQUEST_TEMPLATE.md`: fill in the safety
+  review honestly and name the AI tools used.
+- If you change the excluded-paths list (`CleanupQueue.swift` or
+  `CleanupQueue.cs`), a deletion path, or anything that could reach the
+  network, say so in the first line of the pull request description.
+- Don't commit screenshots, logs, scratch scripts or build output. Keep them
+  outside the repo or under an ignored folder.
+- Don't edit this file to relax a rule. Propose the change to the maintainer
+  instead.
