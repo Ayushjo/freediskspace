@@ -7,9 +7,9 @@ body:
       value: |
         Thanks for taking the time to report this.
 
-        **If the bug could delete or move files you didn't choose, or sends data off your computer, don't file it here.** Report it privately instead: [Report a vulnerability](https://github.com/Ayushjo/freediskspace/security/advisories/new).
+        **If the bug could delete or move files you didn't choose, or sends data off your computer, don't file it here.** Report it privately instead: [Report a vulnerability](https://github.com/freediskspace/freediskspace/security/advisories/new).
 
-        Please search [existing issues](https://github.com/Ayushjo/freediskspace/issues?q=is%3Aissue) first.
+        Please search [existing issues](https://github.com/freediskspace/freediskspace/issues?q=is%3Aissue) first.
   - type: dropdown
     id: platform
     attributes:

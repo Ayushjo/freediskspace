@@ -4,7 +4,7 @@ freedisk.space reads your whole disk and can move files to the Trash. People tru
 
 ## Report a vulnerability privately
 
-Use GitHub's private reporting: **[Report a vulnerability](https://github.com/Ayushjo/freediskspace/security/advisories/new)** (the Security tab, then "Report a vulnerability").
+Use GitHub's private reporting: **[Report a vulnerability](https://github.com/freediskspace/freediskspace/security/advisories/new)** (the Security tab, then "Report a vulnerability").
 
 Please don't open a public issue, discussion or pull request for a security problem until a fix is released.
 
@@ -29,7 +29,7 @@ You'll get credit in the advisory and the release notes unless you'd rather not.
 
 ## Supported versions
 
-Only the latest release gets security fixes. Older versions are not patched. Update to the [latest release](https://github.com/Ayushjo/freediskspace/releases/latest).
+Only the latest release gets security fixes. Older versions are not patched. Update to the [latest release](https://github.com/freediskspace/freediskspace/releases/latest).
 
 ## What's in scope
 

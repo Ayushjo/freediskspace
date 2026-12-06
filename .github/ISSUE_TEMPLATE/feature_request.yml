@@ -5,9 +5,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        Ideas are welcome. Please search [existing issues](https://github.com/Ayushjo/freediskspace/issues?q=is%3Aissue) first.
+        Ideas are welcome. Please search [existing issues](https://github.com/freediskspace/freediskspace/issues?q=is%3Aissue) first.
 
-        Some requests won't fit the project's promises: nothing is deleted outside the Trash-first cleanup, nothing calls the network, and there's no one-click "scan and clean". See [docs/PRD.md](https://github.com/Ayushjo/freediskspace/blob/main/docs/PRD.md) for what the app aims to be.
+        Some requests won't fit the project's promises: nothing is deleted outside the Trash-first cleanup, nothing calls the network, and there's no one-click "scan and clean". See [docs/PRD.md](https://github.com/freediskspace/freediskspace/blob/main/docs/PRD.md) for what the app aims to be.
   - type: dropdown
     id: platform
     attributes:
